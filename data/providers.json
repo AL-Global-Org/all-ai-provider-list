@@ -13072,5 +13072,54 @@
     "env_variable": "CHIXIAOTAO_API_KEY",
     "openai_compatible": true,
     "notes": "OpenAI-compatible multi-model gateway (New API) with USDT, Alipay and WeChat Pay top-up and a live integrity monitor at /truth."
+  },
+  {
+    "id": 761,
+    "name": "HaryAI",
+    "slug": "haryai",
+    "category": "Gateway",
+    "website": "https://haryai.com/en",
+    "api_base_url": "https://api.haryai.com/v1",
+    "popular_models": [
+      "deepseek-flash",
+      "kimi-k3.1-pro",
+      "claude-sonnet-5-6",
+      "doubao-seedance-2-6-261215"
+    ],
+    "env_variable": "HARYAI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Pay-as-you-go API for chat, image, video and audio models. Chat works in OpenAI Chat Completions, OpenAI Responses and Anthropic Messages formats; video uses the vendors' own task formats under https://api.haryai.com/api/v3 and /api/v1. GET https://api.haryai.com/v1/models lists the models with a key. Docs: https://haryai.com/en/docs/api."
+  },
+  {
+    "id": 762,
+    "name": "OakLM",
+    "slug": "oaklm",
+    "category": "Gateway",
+    "website": "https://oaklm.com",
+    "api_base_url": "https://api.oaklm.com/v1",
+    "popular_models": [
+      "deepseek-flash-4.1-cyber",
+      "glm-5.3",
+      "qwen3.8-max"
+    ],
+    "env_variable": "OAKLM_API_KEY",
+    "openai_compatible": true,
+    "notes": "Independent gateway to DeepSeek, GLM, GPT, Qwen, MiMo and Nemotron models for coding and security work. Also accepts OpenAI Responses and Anthropic Messages. Text only. Prepaid credit or 30-day plans."
+  },
+  {
+    "id": 763,
+    "name": "Routara",
+    "slug": "routara",
+    "category": "Gateway",
+    "website": "https://routara.ai",
+    "api_base_url": "https://api.routara.ai/v1",
+    "popular_models": [
+      "openai-gpt-5-4-mini",
+      "anthropic-claude-sonnet-4-6",
+      "google-gemini-3-5-flash"
+    ],
+    "env_variable": "ROUTARA_API_KEY",
+    "openai_compatible": true,
+    "notes": "Hosted, usage-based gateway for multiple model providers. Eligible non-streaming text requests can switch providers before output. Switching model IDs requires explicit fallback configuration."
   }
 ]

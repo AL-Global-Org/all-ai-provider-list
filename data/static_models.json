@@ -10438,6 +10438,21 @@
       "gemini-4-carbon",
       "gemini-4-hydrogen",
       "gemini-3.8-flash"
+    ],
+    "oaklm": [
+      "deepseek-flash-4.1-cyber",
+      "deepseek-v4.1-flash-1214",
+      "deepseek-v4-pro-0813",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "qwen3.8-max",
+      "qwen3.8-flash",
+      "mimo-v2.6-pro",
+      "mimo-v2.6-flash",
+      "nemotron-3-super-120b",
+      "oak-flash",
+      "gpt-6.2-sol",
+      "gpt-6.1-terra"
     ]
   }
 }

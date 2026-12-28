@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T08:08:20.557627+00:00",
-  "total_providers": 759,
-  "total_models": 10640,
+  "updated_at": "2026-12-28T04:19:48.842410+00:00",
+  "total_providers": 762,
+  "total_models": 10660,
   "providers": {
     "openai": {
       "provider_id": 1,
@@ -19558,6 +19558,62 @@
       "source": "unavailable",
       "updated_at": "2026-12-25T08:08:20.557627+00:00",
       "models": []
+    },
+    "haryai": {
+      "provider_id": 761,
+      "provider_name": "HaryAI",
+      "category": "Gateway",
+      "api_base_url": "https://api.haryai.com/v1",
+      "models_endpoint": "https://api.haryai.com/v1/models",
+      "count": 4,
+      "source": "static",
+      "updated_at": "2026-12-28T04:19:48.842410+00:00",
+      "models": [
+        "deepseek-flash",
+        "kimi-k3.1-pro",
+        "claude-sonnet-5-6",
+        "doubao-seedance-2-6-261215"
+      ]
+    },
+    "oaklm": {
+      "provider_id": 762,
+      "provider_name": "OakLM",
+      "category": "Gateway",
+      "api_base_url": "https://api.oaklm.com/v1",
+      "models_endpoint": "https://api.oaklm.com/v1/models",
+      "count": 13,
+      "source": "static",
+      "updated_at": "2026-12-28T04:19:48.842410+00:00",
+      "models": [
+        "deepseek-flash-4.1-cyber",
+        "deepseek-v4.1-flash-1214",
+        "deepseek-v4-pro-0813",
+        "glm-5.3",
+        "glm-5.3-flash",
+        "qwen3.8-max",
+        "qwen3.8-flash",
+        "mimo-v2.6-pro",
+        "mimo-v2.6-flash",
+        "nemotron-3-super-120b",
+        "oak-flash",
+        "gpt-6.2-sol",
+        "gpt-6.1-terra"
+      ]
+    },
+    "routara": {
+      "provider_id": 763,
+      "provider_name": "Routara",
+      "category": "Gateway",
+      "api_base_url": "https://api.routara.ai/v1",
+      "models_endpoint": "https://api.routara.ai/v1/models",
+      "count": 3,
+      "source": "static",
+      "updated_at": "2026-12-28T04:19:48.842410+00:00",
+      "models": [
+        "openai-gpt-5-4-mini",
+        "anthropic-claude-sonnet-4-6",
+        "google-gemini-3-5-flash"
+      ]
     }
   }
 }
