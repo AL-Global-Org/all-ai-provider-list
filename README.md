@@ -1,6 +1,6 @@
 # All AI providers
 
-**764 providers** · 9,501 provider–model entries · API URLs, env vars, and model names in one place.
+**764 providers** · 9,503 provider–model entries · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-28.
 
@@ -743,7 +743,7 @@ One key, many upstream providers.
 | [FastRouter](https://fastrouter.ai) | `https://api.fastrouter.ai/api/v1` | — | `FASTROUTER_API_KEY` |
 | [LLM.Kiwi](https://llm.kiwi) | `https://api.llm.kiwi/v1` | auto, hrLLM | `LLM_KIWI_API_KEY` |
 | [LiteRouter](https://literouter.com) | `https://api.literouter.com/v1` | — | `LITEROUTER_API_KEY` |
-| [GreenPT](https://greenpt.com) | `https://api.greenpt.ai/v1` | — | `GREENPT_API_KEY` |
+| [GreenPT](https://greenpt.com) | `https://api.greenpt.ai/v1` | deepseek-v4.1-flash-1214, glm-5.4 | `GREENPT_API_KEY` |
 | [EURouter](https://eurouter.ai) | `https://api.eurouter.ai/v1` | — | `EUROUTER_API_KEY` |
 | [MNN AI](https://mnnai.ru) | `https://api.mnnai.ru/v1` | — | `MNN_AI_API_KEY` |
 | [MegaNova AI](https://meganova.ai) | `https://api.meganova.ai/v1` | — | `MEGANOVA_AI_API_KEY` |
