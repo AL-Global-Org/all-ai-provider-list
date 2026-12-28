@@ -1,6 +1,6 @@
 # All AI providers
 
-**762 providers** · 9,429 provider–model entries · API URLs, env vars, and model names in one place.
+**763 providers** · 9,441 provider–model entries · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-28.
 
@@ -409,7 +409,7 @@ print(client.chat.completions.create(
 | [Frontier labs](#frontier-labs) | 82 |
 | [Inference platforms](#inference-platforms) | 107 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
-| [Gateways and routers](#gateways-and-routers) | 239 |
+| [Gateways and routers](#gateways-and-routers) | 240 |
 | [Aggregators](#aggregators) | 33 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 33 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **762** |
+| **Total** | **763** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -941,6 +941,7 @@ One key, many upstream providers.
 | [HaryAI](https://haryai.com/en) | `https://api.haryai.com/v1` | deepseek-flash, kimi-k3.1-pro, claude-sonnet-5-6 | `HARYAI_API_KEY` |
 | [OakLM](https://oaklm.com) | `https://api.oaklm.com/v1` | deepseek-flash-4.1-cyber, glm-5.3, qwen3.8-max | `OAKLM_API_KEY` |
 | [Routara](https://routara.ai) | `https://api.routara.ai/v1` | openai-gpt-5-4-mini, anthropic-claude-sonnet-4-6, google-gemini-3-5-flash | `ROUTARA_API_KEY` |
+| [DropRouter](https://droprouter.com) | `https://droprouter.com/v1` | claude-opus-5-6, gpt-6.3-astra, gemini-helium | `DROPROUTER_API_KEY` |
 
 ## Aggregators
 
