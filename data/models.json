@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T04:15:55.355632+00:00",
-  "total_providers": 765,
-  "total_models": 10839,
+  "updated_at": "2026-12-29T04:16:14.101976+00:00",
+  "total_providers": 766,
+  "total_models": 10866,
   "providers": {
     "openai": {
       "provider_id": 1,
@@ -19829,6 +19829,45 @@
         "glm-5.4-unlocked",
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-unlocked"
+      ]
+    },
+    "nexroute": {
+      "provider_id": 767,
+      "provider_name": "NexRoute",
+      "category": "Aggregator",
+      "api_base_url": "https://nexroute.run/v1",
+      "models_endpoint": "https://nexroute.run/v1/models",
+      "count": 27,
+      "source": "static",
+      "updated_at": "2026-12-29T04:16:14.101976+00:00",
+      "models": [
+        "aura-2-en",
+        "aura-2-es",
+        "nova-3",
+        "whisper",
+        "whisper-large-v3-turbo",
+        "gemma-sea-lion-v4-27b-it",
+        "granite-4.0-h-micro",
+        "llama-3.3-70b-instruct-fp8-fast",
+        "phonellm-mini-alpha-2",
+        "bge-base-en-v1.5",
+        "bge-large-en-v1.5",
+        "bge-m3",
+        "bge-small-en-v1.5",
+        "embeddinggemma-2",
+        "plamo-embedding-1b",
+        "qwen3-embedding-0.6b",
+        "flux-1-schnell",
+        "flux-2-dev",
+        "flux-2-klein-4b",
+        "flux-2-klein-9b",
+        "gemma-4-26b-a4b-it",
+        "glm-4.7-flash",
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "qwen2.5-coder-32b-instruct",
+        "qwen3.8-27b",
+        "llama-4-scout-17b-16e-instruct"
       ]
     }
   }

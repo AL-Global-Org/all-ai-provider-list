@@ -13184,5 +13184,26 @@
     "env_variable": "BYPASSED_API_KEY",
     "openai_compatible": true,
     "notes": "Prepaid, pay-as-you-go API with standard and Unlocked DeepSeek, GLM and Kimi models."
+  },
+  {
+    "id": 767,
+    "name": "NexRoute",
+    "slug": "nexroute",
+    "aliases": [
+      "nexroute-ai"
+    ],
+    "category": "Aggregator",
+    "website": "https://nexroute.run",
+    "api_base_url": "https://nexroute.run/v1",
+    "popular_models": [
+      "gpt-oss-120b",
+      "glm-4.7-flash",
+      "qwen2.5-coder-32b-instruct",
+      "flux-2-klein-4b",
+      "whisper-large-v3-turbo"
+    ],
+    "env_variable": "NEXROUTE_API_KEY",
+    "openai_compatible": true,
+    "notes": "Commercial OpenAI-compatible gateway for text (chat), image (FLUX), speech-to-text (Whisper) and embedding models with its own billing; pay-as-you-go in USDT, no KYC, no subscription."
   }
 ]

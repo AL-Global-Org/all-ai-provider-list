@@ -1,6 +1,6 @@
 # All AI providers
 
-**765 providers** · 9,511 provider–model entries · API URLs, env vars, and model names in one place.
+**766 providers** · 9,538 provider–model entries · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-29.
 
@@ -410,7 +410,7 @@ print(client.chat.completions.create(
 | [Inference platforms](#inference-platforms) | 107 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
 | [Gateways and routers](#gateways-and-routers) | 242 |
-| [Aggregators](#aggregators) | 33 |
+| [Aggregators](#aggregators) | 34 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
 | [Search APIs](#search-apis) | 23 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 33 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **765** |
+| **Total** | **766** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -984,6 +984,7 @@ Multi-vendor catalogs under one bill.
 | [321AI](https://321ai.cc) | `https://321ai.cc/v1` | gpt-6.1-sol, deepseek-v4.1-flash-1017 | `AI321_API_KEY` |
 | [Aimyria](https://aimyria.com) | `https://aimyria.com/v1` | deepseek-v4.1-flash, gpt-6-sol | `AIMYRIA_API_KEY` |
 | [PupAPI](https://pupapi.com) | `https://pupapi.com/api/v1` | openai/gpt-5.4, deepseek-v4-flash | `PUPAPI_API_KEY` |
+| [NexRoute](https://nexroute.run) | `https://nexroute.run/v1` | gpt-oss-120b, glm-4.7-flash, qwen2.5-coder-32b-instruct | `NEXROUTE_API_KEY` |
 
 ## OAuth and IDE
 
