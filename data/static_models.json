@@ -10529,6 +10529,16 @@
       "gpt-6.2-astra",
       "gpt-6.2-sol",
       "grok-imagine-image-2.0"
+    ],
+    "bypassed": [
+      "deepseek-v4.1-flash",
+      "deepseek-v4.1-flash-unlocked",
+      "deepseek-v4.1-flash-unlocked-fast",
+      "glm-5.3",
+      "glm-5.3-unlocked",
+      "glm-5.4-unlocked",
+      "kimi-k3.1-pro",
+      "kimi-k3.1-pro-unlocked"
     ]
   }
 }

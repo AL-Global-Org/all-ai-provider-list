@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T15:52:01.096545+00:00",
-  "total_providers": 764,
-  "total_models": 10831,
+  "updated_at": "2026-12-29T04:15:55.355632+00:00",
+  "total_providers": 765,
+  "total_models": 10839,
   "providers": {
     "openai": {
       "provider_id": 1,
@@ -19809,6 +19809,26 @@
         "gpt-6.2-astra",
         "gpt-6.2-sol",
         "grok-imagine-image-2.0"
+      ]
+    },
+    "bypassed": {
+      "provider_id": 766,
+      "provider_name": "Bypassed",
+      "category": "Gateway",
+      "api_base_url": "https://api.bypassed.sh/v1",
+      "models_endpoint": "https://api.bypassed.sh/v1/models",
+      "count": 8,
+      "source": "static",
+      "updated_at": "2026-12-29T04:15:55.355632+00:00",
+      "models": [
+        "deepseek-v4.1-flash",
+        "deepseek-v4.1-flash-unlocked",
+        "deepseek-v4.1-flash-unlocked-fast",
+        "glm-5.3",
+        "glm-5.3-unlocked",
+        "glm-5.4-unlocked",
+        "kimi-k3.1-pro",
+        "kimi-k3.1-pro-unlocked"
       ]
     }
   }

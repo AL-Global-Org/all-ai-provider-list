@@ -13164,5 +13164,25 @@
     "env_variable": "APIRUNA_API_KEY",
     "openai_compatible": true,
     "notes": "Unified pay-as-you-go AI model API for developers in Russia, for Claude Code, Codex and custom applications. OpenAI-compatible base URL https://api.apiruna.ai/v1; Anthropic-compatible base URL https://api.apiruna.ai. Prepaid usage-based credits, no monthly fee, top-up in roubles via SBP. Docs: https://apiruna.ai/docs"
+  },
+  {
+    "id": 766,
+    "name": "Bypassed",
+    "slug": "bypassed",
+    "aliases": [
+      "bypassed.sh",
+      "bypassedsh"
+    ],
+    "category": "Gateway",
+    "website": "https://bypassed.sh",
+    "api_base_url": "https://api.bypassed.sh/v1",
+    "popular_models": [
+      "deepseek-v4.1-flash-unlocked",
+      "glm-5.3-unlocked",
+      "kimi-k3.1-pro-unlocked"
+    ],
+    "env_variable": "BYPASSED_API_KEY",
+    "openai_compatible": true,
+    "notes": "Prepaid, pay-as-you-go API with standard and Unlocked DeepSeek, GLM and Kimi models."
   }
 ]
