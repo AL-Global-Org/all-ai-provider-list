@@ -1,8 +1,8 @@
 # All AI providers
 
-**766 providers** · 9,538 provider–model entries · API URLs, env vars, and model names in one place.
+**768 providers** · 9,593 provider–model entries · API URLs, env vars, and model names in one place.
 
-Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-29.
+Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-30.
 
 **New:** use this catalog from any AI agent with the [MCP server](#mcp-server): `npx -y all-ai-provider-list-mcp`.
 
@@ -409,8 +409,8 @@ print(client.chat.completions.create(
 | [Frontier labs](#frontier-labs) | 82 |
 | [Inference platforms](#inference-platforms) | 107 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 61 |
-| [Gateways and routers](#gateways-and-routers) | 242 |
-| [Aggregators](#aggregators) | 34 |
+| [Gateways and routers](#gateways-and-routers) | 243 |
+| [Aggregators](#aggregators) | 35 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
 | [Search APIs](#search-apis) | 23 |
@@ -421,7 +421,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 33 |
 | [Local and self-hosted](#local-and-self-hosted) | 43 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **766** |
+| **Total** | **768** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -944,6 +944,7 @@ One key, many upstream providers.
 | [DropRouter](https://droprouter.com) | `https://droprouter.com/v1` | claude-opus-5-6, gpt-6.3-astra, gemini-helium | `DROPROUTER_API_KEY` |
 | [ApiRuna](https://apiruna.ai/) | `https://api.apiruna.ai/v1` | claude-sonnet-5, gpt-5.6-sol, deepseek-v4-pro | `APIRUNA_API_KEY` |
 | [Bypassed](https://bypassed.sh) | `https://api.bypassed.sh/v1` | deepseek-v4.1-flash-unlocked, glm-5.3-unlocked, kimi-k3.1-pro-unlocked | `BYPASSED_API_KEY` |
+| [Deftrouter](https://deftrouter.com) | `https://api.deftrouter.com/v1` | openai-gpt-5-4-mini, google-gemini-3-5-flash, openai-gpt-6-2-sol | `DEFTROUTER_API_KEY` |
 
 ## Aggregators
 
@@ -985,6 +986,7 @@ Multi-vendor catalogs under one bill.
 | [Aimyria](https://aimyria.com) | `https://aimyria.com/v1` | deepseek-v4.1-flash, gpt-6-sol | `AIMYRIA_API_KEY` |
 | [PupAPI](https://pupapi.com) | `https://pupapi.com/api/v1` | openai/gpt-5.4, deepseek-v4-flash | `PUPAPI_API_KEY` |
 | [NexRoute](https://nexroute.run) | `https://nexroute.run/v1` | gpt-oss-120b, glm-4.7-flash, qwen2.5-coder-32b-instruct | `NEXROUTE_API_KEY` |
+| [CDKAPI](https://www.cdkapi.com) | `https://www.cdkapi.com/v1` | claude-opus-5-6, claude-sonnet-4-6, gpt-6-astra | `CDKAPI_API_KEY` |
 
 ## OAuth and IDE
 

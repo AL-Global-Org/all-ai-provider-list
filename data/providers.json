@@ -13205,5 +13205,37 @@
     "env_variable": "NEXROUTE_API_KEY",
     "openai_compatible": true,
     "notes": "Commercial OpenAI-compatible gateway for text (chat), image (FLUX), speech-to-text (Whisper) and embedding models with its own billing; pay-as-you-go in USDT, no KYC, no subscription."
+  },
+  {
+    "id": 768,
+    "name": "CDKAPI",
+    "slug": "cdkapi",
+    "category": "Aggregator",
+    "website": "https://www.cdkapi.com",
+    "api_base_url": "https://www.cdkapi.com/v1",
+    "popular_models": [
+      "claude-opus-5-6",
+      "claude-sonnet-4-6",
+      "gpt-6-astra"
+    ],
+    "env_variable": "CDKAPI_API_KEY",
+    "openai_compatible": true,
+    "notes": "CDKAPI OpenAI-compatible aggregator; model availability depends on the API key's bound group."
+  },
+  {
+    "id": 769,
+    "name": "Deftrouter",
+    "slug": "deftrouter",
+    "category": "Gateway",
+    "website": "https://deftrouter.com",
+    "api_base_url": "https://api.deftrouter.com/v1",
+    "popular_models": [
+      "openai-gpt-5-4-mini",
+      "google-gemini-3-5-flash",
+      "openai-gpt-6-2-sol"
+    ],
+    "env_variable": "DEFTROUTER_API_KEY",
+    "openai_compatible": true,
+    "notes": "Use these model IDs with Chat Completions. Claude models use the separate Messages API."
   }
 ]
