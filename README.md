@@ -1,6 +1,6 @@
 # All AI providers
 
-**768 providers** · 9,593 provider–model entries · API URLs, env vars, and model names in one place.
+**768 providers** · 9,588 provider–model entries · API URLs, env vars, and model names in one place.
 
 Always confirm endpoints against official docs. To add or correct a provider so the pull request can auto-merge, see [docs/contributing.md](docs/contributing.md) (coding agents: [AGENTS.md](AGENTS.md)). Updated 2026-12-30.
 
@@ -939,7 +939,7 @@ One key, many upstream providers.
 | [I Code Easy](https://icodeeasy.ai) | `https://api.icodeeasy.ai/v1` | k3.1-pro | `ICODEEASY_API_KEY` |
 | [ChiXiaoTao API](https://api.chixiaotao.cn) | `https://api.chixiaotao.cn/v1` | — | `CHIXIAOTAO_API_KEY` |
 | [HaryAI](https://haryai.com/en) | `https://api.haryai.com/v1` | deepseek-flash, kimi-k3.1-pro, claude-sonnet-5-6 | `HARYAI_API_KEY` |
-| [OakLM](https://oaklm.com) | `https://api.oaklm.com/v1` | deepseek-flash-4.1-cyber, glm-5.3, qwen3.8-max | `OAKLM_API_KEY` |
+| [OakLM](https://oaklm.com) | `https://api.oaklm.com/v1` | deepseek-v4.1-flash-1214, glm-5.4, kimi-k3.2-flash | `OAKLM_API_KEY` |
 | [Routara](https://routara.ai) | `https://api.routara.ai/v1` | openai-gpt-5-4-mini, anthropic-claude-sonnet-4-6, google-gemini-3-5-flash | `ROUTARA_API_KEY` |
 | [DropRouter](https://droprouter.com) | `https://droprouter.com/v1` | claude-opus-5-6, gpt-6.3-astra, gemini-helium | `DROPROUTER_API_KEY` |
 | [ApiRuna](https://apiruna.ai/) | `https://api.apiruna.ai/v1` | claude-sonnet-5, gpt-5.6-sol, deepseek-v4-pro | `APIRUNA_API_KEY` |

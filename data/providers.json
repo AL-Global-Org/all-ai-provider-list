@@ -13101,13 +13101,13 @@
     "website": "https://oaklm.com",
     "api_base_url": "https://api.oaklm.com/v1",
     "popular_models": [
-      "deepseek-flash-4.1-cyber",
-      "glm-5.3",
-      "qwen3.8-max"
+      "deepseek-v4.1-flash-1214",
+      "glm-5.4",
+      "kimi-k3.2-flash"
     ],
     "env_variable": "OAKLM_API_KEY",
     "openai_compatible": true,
-    "notes": "Independent gateway to DeepSeek, GLM, GPT, Qwen, MiMo and Nemotron models for coding and security work. Also accepts OpenAI Responses and Anthropic Messages. Text only. Prepaid credit or 30-day plans."
+    "notes": "Independent gateway to DeepSeek, GLM, Kimi, Qwen, MiniMax and Grok models for coding. Also accepts OpenAI Responses and Anthropic Messages. Text only. Prepaid credit or 30-day plans."
   },
   {
     "id": 763,
