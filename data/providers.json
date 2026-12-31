@@ -13237,5 +13237,23 @@
     "env_variable": "DEFTROUTER_API_KEY",
     "openai_compatible": true,
     "notes": "Use these model IDs with Chat Completions. Claude models use the separate Messages API."
+  },
+  {
+    "id": 770,
+    "name": "IZITOK",
+    "slug": "izitok",
+    "category": "Gateway",
+    "website": "https://izitok.com",
+    "api_base_url": "https://api.izitok.com/v1",
+    "popular_models": [
+      "seedance-2-6",
+      "kling-4.0",
+      "nano-banana-3",
+      "gpt-6.2-sol",
+      "gemini-helium"
+    ],
+    "env_variable": "IZITOK_API_KEY",
+    "openai_compatible": true,
+    "notes": "Independent reseller: video, image, voice and text models on one prepaid key; chat completions and responses for text, cost limit per request, prices as JSON at /v1/pricing"
   }
 ]

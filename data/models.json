@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T04:17:22.175119+00:00",
-  "total_providers": 768,
-  "total_models": 10921,
+  "updated_at": "2026-12-31T04:13:07.356743+00:00",
+  "total_providers": 769,
+  "total_models": 10926,
   "providers": {
     "openai": {
       "provider_id": 1,
@@ -19947,6 +19947,23 @@
         "openai-gpt-5-4-nano",
         "openai-gpt-5-5",
         "openai-gpt-6-2-sol"
+      ]
+    },
+    "izitok": {
+      "provider_id": 770,
+      "provider_name": "IZITOK",
+      "category": "Gateway",
+      "api_base_url": "https://api.izitok.com/v1",
+      "models_endpoint": "https://api.izitok.com/v1/models",
+      "count": 5,
+      "source": "static",
+      "updated_at": "2026-12-31T04:13:07.356743+00:00",
+      "models": [
+        "seedance-2-6",
+        "kling-4.0",
+        "nano-banana-3",
+        "gpt-6.2-sol",
+        "gemini-helium"
       ]
     }
   }
